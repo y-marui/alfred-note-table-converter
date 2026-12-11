@@ -1,3 +1,6 @@
+---
+description: "AI entry point for the note-table-converter Alfred workflow (written in Japanese): reading order of docs, project overview and layout, applied dev-charter principles, project-specific rules, tool assignments, prohibited actions, and development commands."
+---
 # AI_CONTEXT.md — alfred-note-table-converter
 
 > このファイルは開発憲章（`docs/dev-charter/`）をこのプロジェクト向けにまとめたものです。
