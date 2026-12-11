@@ -1,3 +1,6 @@
+---
+description: "Functional specification of the tbl keyword: the Alfred object graph, the convert, open, and help commands with result item fields, and the Markdown and LaTeX table conversion rules."
+---
 # Specification
 
 > Functional specification, behavior definition, and data flow for alfred-note-table-converter.

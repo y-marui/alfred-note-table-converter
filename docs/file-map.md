@@ -1,3 +1,6 @@
+---
+description: "File-level dependency map of the entry binary and internal packages with call flow, package dependency table, and tests; update it as files are added or roles change."
+---
 # File Map
 
 > File-level dependency map for alfred-note-table-converter.

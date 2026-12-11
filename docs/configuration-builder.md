@@ -1,3 +1,6 @@
+---
+description: "Generic reference for Alfred's Configuration Builder (userconfigurationconfig): entry keys, how variables reach scripts, per-widget config keys, and this project's configuration."
+---
 # Alfred Configuration Builder
 
 Alfred's Configuration Builder (`userconfigurationconfig` in `info.plist`) lets users

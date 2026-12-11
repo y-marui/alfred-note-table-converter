@@ -1,3 +1,6 @@
+---
+description: "Architecture of the Go Alfred workflow that converts clipboard tables between Markdown and LaTeX: the single entry binary, how clipboard text reaches it, the native Clipboard Output paste, directory roles, and dependencies."
+---
 # Architecture
 
 ## Overview
