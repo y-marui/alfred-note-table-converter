@@ -62,7 +62,6 @@ Convert a Markdown or LaTeX table on the clipboard via the `tbl` keyword.
 |---|---|
 | [docs/architecture.md](docs/architecture.md) | Full architecture and layer design |
 | [docs/specification.md](docs/specification.md) | Functional specification and data flow |
-| [docs/file-map.md](docs/file-map.md) | File-level dependency map |
 | [docs/ui-design.md](docs/ui-design.md) | Alfred result item UI conventions |
 | [docs/configuration-builder.md](docs/configuration-builder.md) | This project's Configuration Builder settings |
 | [DEVELOPING.md](DEVELOPING.md) | Adding commands, release process |
